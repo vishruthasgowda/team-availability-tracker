@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Team Availability Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="board-wrap">
+
+    <header class="board-header">
+      <div class="header-left">
+        <span class="room-number">RM 04</span>
+        <div>
+          <h1>Team Directory</h1>
+          <p class="subtitle">Slide a nameplate to update presence. Everyone sees it the instant it changes.</p>
+        </div>
+      </div>
+      <div class="conn-status" id="connStatus">
+        <span class="conn-dot"></span>
+        <span id="connLabel">Connecting…</span>
+      </div>
+    </header>
+
+    <section class="add-row">
+      <input id="newName" type="text" placeholder="Add a name to the board…" maxlength="40" />
+      <button id="addBtn">Add nameplate</button>
+    </section>
+
+    <p id="errorBanner" class="error-banner" hidden></p>
+
+    <main id="board" class="board" aria-live="polite">
+      <!-- nameplates injected here -->
+    </main>
+
+    <p id="emptyState" class="empty-state" hidden>The board is empty. Add your first teammate above.</p>
+
+  </div>
+
+  <footer class="credit">
+    <span>Live sync powered by Supabase Realtime</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
