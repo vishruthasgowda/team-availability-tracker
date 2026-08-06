@@ -5,5 +5,5 @@
 // has the permissions you grant it via Row Level Security (RLS).
 // ─────────────────────────────────────────────────────────────
 
-const SUPABASE_URL = "https://YOUR-PROJECT-REF.supabase.co";
-const SUPABASE_ANON_KEY = "YOUR-ANON-PUBLIC-KEY";
+const SUPABASE_URL = "https://kjzibprbbrhigpqkllia.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_XECZxpLpzHSfKet5TmXA_w_nr_xq_jP";
